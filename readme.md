@@ -8,7 +8,7 @@
 
 **Transform your browsing experience with powerful on-device AI capabilities**
 
-[Features](#-features) • [Installation](#-installation) • [Usage](#-usage) • [Technology](#-technology-stack) • [Contributing](#-contributing)
+[Features](#-features) • [Installation](#-installation) • [Usage](#-usage) • [Documentation](#-documentation) • [Technology](#-technology-stack) • [Contributing](#-contributing)
 
 </div>
 
@@ -532,6 +532,50 @@ WriteBee includes a powerful grammar checker powered by Chrome's on-device Proof
 - Compare information from multiple sources
 - Extract key insights
 
+
+---
+
+## 📚 Documentation
+
+WriteBee comes with comprehensive documentation for all users:
+
+### Quick Access
+
+| Document | Audience | Description |
+|----------|----------|-------------|
+| [📖 README.md](./readme.md) | All Users | Main project overview and quick start |
+| [👤 User Manual](./docs/USER_MANUAL.md) | End Users | Detailed usage instructions and guides |
+| [👨‍💻 Developer Guide](./docs/DEVELOPER_GUIDE.md) | Developers | Development setup and contribution guide |
+| [⚙️ API Reference](./docs/API.md) | Developers | Technical API reference |
+| [🏗️ Architecture](./docs/ARCHITECTURE.md) | Architects | System design and architecture |
+| [📋 Project Details](./project-details.md) | Contributors | Project background and inspiration |
+
+### For End Users
+- **[User Manual](./docs/USER_MANUAL.md)** - Complete guide to all features
+- **[Installation Guide](#-installation)** - Step-by-step setup instructions
+- **[Troubleshooting](./docs/USER_MANUAL.md#troubleshooting)** - Common issues and solutions
+- **[FAQ](./docs/USER_MANUAL.md#faq)** - Frequently asked questions
+
+### For Developers
+- **[Developer Guide](./docs/DEVELOPER_GUIDE.md)** - Setup, architecture, and contribution guidelines
+- **[API Reference](./docs/API.md)** - Complete API documentation
+- **[Architecture](./docs/ARCHITECTURE.md)** - System design and data flow
+- **[Testing Guide](./docs/DEVELOPER_GUIDE.md#testing)** - Testing and debugging procedures
+
+### Documentation Features
+- **Searchable** - All documents support Ctrl+F search
+- **Cross-referenced** - Links between related topics
+- **Versioned** - Matches WriteBee v1.2 features
+- **Comprehensive** - 90,000+ characters of documentation
+
+### Getting Help
+1. Check the **[User Manual](./docs/USER_MANUAL.md)** for usage questions
+2. Review **[Troubleshooting](./docs/USER_MANUAL.md#troubleshooting)** for common issues
+3. Consult the **[FAQ](./docs/USER_MANUAL.md#faq)** for quick answers
+4. For developers, see the **[Developer Guide](./docs/DEVELOPER_GUIDE.md)**
+
+### Contributing to Documentation
+We welcome documentation improvements! See the **[Contributing](#-contributing)** section for details.
 
 ---
 
