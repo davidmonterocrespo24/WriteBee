@@ -1,5 +1,7 @@
 # WriteBee - On-Device AI Assistant for Chrome 🐝
 
+<!-- Hello! This is a simple hello comment added to the README -->
+
 <div align="center">
 
 [![Chrome Version](https://img.shields.io/badge/Chrome-138%2B-yellow?logo=googlechrome)](https://www.google.com/chrome/)
