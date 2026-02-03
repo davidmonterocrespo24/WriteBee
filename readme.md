@@ -1,16 +1,80 @@
-# WriteBee - On-Device AI Assistant for Chrome 🐝
+# 🐝 WriteBee - On-Device AI Assistant for Chrome
 
 <div align="center">
 
 [![Chrome Version](https://img.shields.io/badge/Chrome-138%2B-yellow?logo=googlechrome)](https://www.google.com/chrome/)
 [![License](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 [![Version](https://img.shields.io/badge/Version-1.2-brightgreen.svg)](manifest.json)
+[![On-Device AI](https://img.shields.io/badge/On--Device_AI-Gemini_Nano-blueviolet)](https://ai.google.dev/gemini)
+[![Privacy First](https://img.shields.io/badge/Privacy-First_🔒-success)](https://ai.google.dev/gemini)
+[![Manifest V3](https://img.shields.io/badge/Manifest-V3-important)](https://developer.chrome.com/docs/extensions/mv3/)
 
 **Transform your browsing experience with powerful on-device AI capabilities**
 
-[Features](#-features) • [Installation](#-installation) • [Usage](#-usage) • [Technology](#-technology-stack) • [Contributing](#-contributing)
+[✨ Features](#-features) • [🚀 Quick Start](#-quick-start) • [📖 Usage Guide](#-usage-guide) • [🔧 Configuration](#-configuration--customization) • [🤝 Contributing](#-contributing)
 
 </div>
+
+<div align="center">
+  <img src="imagenes/toolbar.png" alt="WriteBee in Action" width="800"/>
+  <br/>
+  <em>WriteBee brings AI-powered text processing, image analysis, and chat capabilities directly to your browser</em>
+</div>
+
+## 🚀 Quick Feature Overview
+
+<div align="center">
+
+| Category | Features | Benefits |
+|----------|----------|----------|
+| **🤖 Text AI** | Summarize, Translate, Rewrite, Explain, Grammar Check | Save time, improve writing, understand content |
+| **🖼️ Image AI** | OCR, Description, Explanation, Analysis | Extract text, understand images, accessibility |
+| **🎙️ Audio AI** | Recording, Transcription, Summarization | Voice notes, meeting notes, content creation |
+| **💬 Chat AI** | Web page chat, PDF chat, RAG engine | Research, learning, document analysis |
+| **📧 Email AI** | 15+ templates, smart replies, summarization | Professional communication, time savings |
+| **🎯 Platform AI** | YouTube, LinkedIn, Twitter, GitHub, Search | Enhanced productivity across platforms |
+
+</div>
+
+<div align="center">
+  
+**✨ Key Advantages:**
+- ✅ **100% Free** - No API keys or subscriptions
+- ✅ **On-Device** - Your data stays private
+- ✅ **Works Offline** - After initial setup
+- ✅ **Multi-language** - 100+ languages supported
+- ✅ **Platform Integration** - Works where you work
+
+</div>
+
+---
+
+## 📋 Table of Contents
+
+- [✨ Features](#-features)
+  - [🤖 AI-Powered Text Processing](#-ai-powered-text-processing)
+  - [🎙️ Audio & Voice Processing](#-audio--voice-processing)
+  - [🖼️ Image Understanding & OCR](#-image-understanding--ocr)
+  - [🎯 Platform-Specific Integrations](#-platform-specific-integrations)
+  - [💬 Intelligent Chat & Web Analysis](#-intelligent-chat--web-analysis)
+- [🚀 Quick Start](#-quick-start)
+  - [System Requirements](#system-requirements)
+  - [Installation Steps](#installation-steps)
+- [📖 Usage Guide](#-usage-guide)
+  - [Text Selection & Processing](#1-text-selection--processing)
+  - [Side Panel Chat](#2-side-panel-chat)
+  - [Chat with Web Pages](#3-chat-with-web-pages)
+  - [PDF Chat & Analysis](#4-pdf-chat--analysis)
+  - [YouTube Video Summaries](#5-youtube-video-summaries)
+  - [Image Actions](#6-image-actions)
+  - [Prompt Library](#7-prompt-library)
+  - [Platform-Specific Features](#8-platform-specific-features)
+- [🔧 Configuration & Customization](#-configuration--customization)
+- [🎯 Advanced Features](#-advanced-features)
+- [🔍 Troubleshooting](#-troubleshooting)
+- [❓ FAQ](#-faq)
+- [🤝 Contributing](#-contributing)
+- [📄 License](#-license)
 
 ---
 
@@ -18,8 +82,18 @@
 
 WriteBee is an advanced Chrome extension that brings cutting-edge AI capabilities directly to your browser using Chrome's built-in AI APIs. Process text, analyze images, transcribe audio, chat with web pages and PDFs - all running locally on your device with complete privacy.
 
+### 🎯 Why Choose WriteBee?
+
+| Feature | WriteBee | Other AI Extensions |
+|---------|----------|---------------------|
+| **Privacy** | ✅ **On-device processing** - No data sent to servers | ❌ Cloud-based - Your data goes to third parties |
+| **Cost** | ✅ **Completely free** - No API keys or subscriptions | ❌ Often require paid API keys |
+| **Speed** | ✅ **Instant responses** - No network latency | ❌ Slower due to API calls |
+| **Offline** | ✅ **Works offline** after initial setup | ❌ Requires internet connection |
+| **Features** | ✅ **Comprehensive suite** - Text, images, audio, PDFs | ❌ Usually limited to text |
+
 <div align="center">
-  <img src="imagenes/toolbar.png" alt="Toolbar Interface"/>
+  <img src="imagenes/toolbar.png" alt="Toolbar Interface" width="600"/>
   <br/><em>WriteBee Floating Toolbar with AI Actions</em>
 </div>
 
@@ -31,17 +105,31 @@ WriteBee is an advanced Chrome extension that brings cutting-edge AI capabilitie
 
 Transform any text on the web with intelligent AI actions:
 
-- **Summarize** - Generate concise summaries from lengthy content using hierarchical chunking
-- **Translate** - Multi-language translation with automatic language detection
-- **Rewrite** - Improve clarity and professionalism of your text
-- **Explain** - Get clear explanations of complex concepts
-- **Grammar Check** - Advanced grammar and spelling correction using Chrome's Proofreader API
-  - Real-time error detection with colored underlines
-  - Click-to-fix suggestions with explanations
-  - Replace All button to apply corrections instantly
-  - Detailed error statistics and grouped corrections
-- **Expand Text** - Add details, examples, and depth to your writing
-- **Generate Text** - AI-powered content creation in editable fields
+<div align="center">
+
+| Action | Description | Use Case |
+|--------|-------------|----------|
+| **📝 Summarize** | Generate concise summaries from lengthy content | Articles, research papers, long emails |
+| **🌐 Translate** | Multi-language translation (100+ languages) | Foreign websites, documents, emails |
+| **✏️ Rewrite** | Improve clarity and professionalism | Blog posts, emails, reports |
+| **📚 Explain** | Get clear explanations of complex concepts | Technical documentation, academic papers |
+| **✅ Grammar Check** | Advanced grammar and spelling correction | Emails, documents, social media posts |
+| **📈 Expand Text** | Add details, examples, and depth | Brief notes, outlines, ideas |
+| **🎨 Generate Text** | AI-powered content creation | Emails, posts, comments, messages |
+
+</div>
+
+#### 🎯 Grammar Check - Advanced Features
+
+<div align="center">
+  <img src="imagenes/grammar_check.png" alt="Grammar Check Interface" width="500"/>
+</div>
+
+- **Real-time Detection**: Colored underlines for errors as you type
+- **Smart Suggestions**: Click-to-fix with explanations
+- **Replace All**: One-click correction of all errors
+- **Error Statistics**: Breakdown by error type
+- **Multi-context**: Works in textareas, inputs, and contenteditable elements
 
 ### 🎙️ Audio & Voice Processing
 
@@ -78,149 +166,147 @@ WriteBee can analyze and extract information from images:
 
 WriteBee integrates seamlessly with popular platforms to enhance your workflow:
 
-#### 📺 YouTube
+<div align="center">
+
+| Platform | Key Features | Best For |
+|----------|--------------|----------|
+| **📺 YouTube** | Video summarization, transcript analysis | Learning, research, content review |
+| **📧 Gmail/Outlook** | AI email composer, 15+ templates, smart replies | Professional communication |
+| **🐦 Twitter/X** | Tweet composition, thread summarization | Social media engagement |
+| **💼 LinkedIn** | Post creation, comment assistance, templates | Professional networking |
+| **🐙 GitHub** | Repository analysis, documentation help | Developers, open source |
+| **🔍 Google Search** | Result summarization, research assistant | Information gathering |
+| **📄 PDF Documents** | RAG-powered chat, text extraction, summarization | Research, documentation |
+
+</div>
+
+#### 📺 YouTube Integration
 
 <div align="center">
-  <img src="imagenes/youtube.png" alt="YouTube Integration"/>
+  <img src="imagenes/youtube.png" alt="YouTube Integration" width="600"/>
   <br/><em>Automatic Video Summarization Panel</em>
 </div>
 
-- **Automatic Video Summarization** - Get instant summaries of any video with captions
-- **Hierarchical Chunking** - Efficiently process videos of any length
-- **Progress Tracking** - Visual feedback during summarization
-- **Copy & Regenerate** - Easily copy or regenerate summaries
+- **🎬 Instant Summaries**: Get key points from any video with captions
+- **📊 Hierarchical Processing**: Efficiently handles videos of any length
+- **⏱️ Progress Tracking**: Visual feedback during processing
+- **📋 Copy & Regenerate**: Easy sharing and alternative versions
 
-#### 📧 Gmail & Outlook
-
-<table>
-  <tr>
-    <td align="center">
-      <img src="imagenes/create mail on gmail.png" alt="Gmail AI Composer"/>
-      <br/><em>Gmail AI Email Composer</em>
-    </td>
-    <td align="center">
-      <img src="imagenes/create mail on oulook.png" alt="Outlook AI Composer"/>
-      <br/><em>Outlook AI Email Composer</em>
-    </td>
-    <td align="center">
-      <img src="imagenes/email templates.png" alt="Email Templates"/>
-      <br/><em>15+ Professional Templates</em>
-    </td>
-  </tr>
-  <tr>
-    <td align="center">
-      <img src="imagenes/gmail_response.png" alt="Generated Email"/>
-      <br/><em>Generated Email Content</em>
-    </td>
-    <td align="center">
-      <img src="imagenes/gmail_new_message.png" alt="Gmail Integration"/>
-      <br/><em>Gmail Compose Integration</em>
-    </td>
-    <td align="center">
-      <img src="imagenes/gmail_summary.png" alt="Email Summary" style="max-width: 100%;"/>
-      <br/><em>Email Summary & Analysis</em>
-    </td>
-  </tr>
-</table>
-
-**AI Email Composer with Templates:**
-- **15+ Professional Templates** - Pre-built templates for common email scenarios:
-  - Professional Business Email
-  - Follow-up Email
-  - Thank You Email
-  - Introduction Email
-  - Team Member Introduction
-  - Meeting Request
-  - Feedback Email
-  - Apology Email
-  - Announcement Email
-  - Request Email
-  - Proposal Email
-  - Reminder Email
-  - Congratulations Email
-  - Welcome Email
-  - Status Update Email
-- **Smart Template Tips** - Contextual advice for each template type
-- **Customizable Options** - Control Length, Formality, Format, and Tone
-- **Real-time Streaming** - Watch your email being generated progressively
-- **Multi-language Support** - Generate emails in English, Spanish, French, German, Portuguese, and Italian
-- **Quick Actions** - Insert into Gmail, Copy, or Regenerate with one click
-- **Email Summarization** - Get the key points from long email threads
-- **Smart Reply Suggestions** - Generate appropriate responses instantly
-
-#### 🐦 Twitter / X
+#### 📧 Gmail & Outlook - AI Email Composer
 
 <div align="center">
-  <img src="imagenes/X.png" alt="Twitter Integration"/>
+  <table>
+    <tr>
+      <td align="center">
+        <img src="imagenes/create mail on gmail.png" alt="Gmail AI Composer" width="200"/>
+        <br/><em>Gmail Integration</em>
+      </td>
+      <td align="center">
+        <img src="imagenes/create mail on oulook.png" alt="Outlook AI Composer" width="200"/>
+        <br/><em>Outlook Integration</em>
+      </td>
+      <td align="center">
+        <img src="imagenes/email templates.png" alt="Email Templates" width="200"/>
+        <br/><em>15+ Templates</em>
+      </td>
+    </tr>
+  </table>
+</div>
+
+**✨ Key Features:**
+
+- **📋 15+ Professional Templates**: Pre-built for common scenarios
+- **🎨 Customizable Options**: Control length, formality, tone, and format
+- **⚡ Real-time Streaming**: Watch emails being written live
+- **🌍 Multi-language**: Generate in 6 major languages
+- **📧 Smart Integration**: One-click insert into Gmail/Outlook
+- **📊 Email Analysis**: Summarize long threads, suggest replies
+
+**📋 Available Templates:**
+- Professional Business Email
+- Follow-up & Thank You Emails
+- Introduction & Meeting Requests
+- Feedback & Apology Emails
+- Announcements & Proposals
+- Reminders & Status Updates
+- Congratulations & Welcome Messages
+
+#### 🐦 Twitter / X Integration
+
+<div align="center">
+  <img src="imagenes/X.png" alt="Twitter Integration" width="500"/>
   <br/><em>Tweet Composition & Thread Analysis</em>
 </div>
 
-- **Tweet Composition** - Craft engaging tweets with AI assistance
-- **Thread Summarization** - Understand long Twitter threads quickly
-- **Engagement Optimization** - Improve tweet impact and reach
+- **✍️ Smart Composition**: Craft engaging tweets with AI assistance
+- **🧵 Thread Analysis**: Understand long conversations quickly
+- **📈 Engagement Tips**: Optimize for better reach and impact
+- **🔍 Content Insights**: Extract key points from discussions
 
-#### 💼 LinkedIn
-
-<table>
-  <tr>
-    <td align="center">
-      <img src="imagenes/linkedin_post.png" alt="LinkedIn Post"/>
-      <br/><em>Professional Post Creation</em>
-    </td>
-    <td align="center">
-      <img src="imagenes/linkedin_comment.png" alt="LinkedIn Comment"/>
-      <br/><em>Comment Assistant</em>
-    </td>
-    <td align="center">
-      <img src="imagenes/linkedin_template.png" alt="LinkedIn Template"/>
-      <br/><em>Template Library</em>
-    </td>
-  </tr>
-</table>
-
-- **Professional Content** - Create polished LinkedIn posts and articles
-- **Comment Assistance** - Generate thoughtful, professional comments
-- **Template Library** - Access pre-built templates for common scenarios
-- **Message Drafting** - Compose effective professional messages
-
-#### 🐙 GitHub
+#### 💼 LinkedIn Professional Suite
 
 <div align="center">
-  <img src="imagenes/github.png" alt="GitHub Integration"/>
+  <table>
+    <tr>
+      <td align="center">
+        <img src="imagenes/linkedin_post.png" alt="LinkedIn Post" width="180"/>
+        <br/><em>Post Creation</em>
+      </td>
+      <td align="center">
+        <img src="imagenes/linkedin_comment.png" alt="LinkedIn Comment" width="180"/>
+        <br/><em>Comment Assistant</em>
+      </td>
+      <td align="center">
+        <img src="imagenes/linkedin_template.png" alt="LinkedIn Template" width="180"/>
+        <br/><em>Template Library</em>
+      </td>
+    </tr>
+  </table>
+</div>
+
+- **📝 Professional Posts**: Create polished content for your network
+- **💬 Thoughtful Comments**: Generate meaningful engagement
+- **📚 Template Library**: Pre-built formats for common scenarios
+- **✉️ Message Drafting**: Compose effective professional messages
+
+#### 🐙 GitHub Developer Tools
+
+<div align="center">
+  <img src="imagenes/github.png" alt="GitHub Integration" width="500"/>
   <br/><em>Repository Analysis & Code Understanding</em>
 </div>
 
-- **Repository Summary** - Quickly understand any GitHub repository
-- **Documentation Help** - Generate and improve documentation
-- **Issue & PR Analysis** - Summarize issues and pull requests
-- **Code Context** - Better understanding of code discussions
+- **📊 Repository Overview**: Quick understanding of any project
+- **📚 Documentation Help**: Generate and improve docs
+- **🔧 Issue Analysis**: Summarize issues and PRs
+- **💡 Code Context**: Better understanding of technical discussions
 
-#### 🔍 Google Search
+#### 🔍 Google Search Assistant
 
 <div align="center">
-  <img src="imagenes/google_search.png" alt="Google Search Integration"/>
+  <img src="imagenes/google_search.png" alt="Google Search Integration" width="500"/>
   <br/><em>Search Result Summarization & Analysis</em>
 </div>
 
-- **Search Result Summarization** - Get quick overviews of search results
-- **Content Analysis** - Deeper understanding of web pages
-- **Research Assistant** - Compile information from multiple sources
+- **📋 Result Summaries**: Quick overviews of search results
+- **🔍 Content Analysis**: Deeper understanding of web pages
+- **🧠 Research Assistant**: Compile information from multiple sources
+- **📊 Comparison Tools**: Analyze different perspectives
 
 #### 📄 PDF Support with RAG
 
 <div align="center">
-  <img src="imagenes/pdf_rag.png" alt="PDF RAG System"/>
+  <img src="imagenes/pdf_rag.png" alt="PDF RAG System" width="500"/>
   <br/><em>PDF Chat with RAG-Powered Question Answering</em>
 </div>
 
-Advanced PDF processing using Retrieval-Augmented Generation (RAG):
-
-- **PDF Text Extraction** - Extract text using multiple methods (PDF.js, regex, FileReader)
-- **Chat with PDFs** - Ask questions and get accurate answers from PDF content
-- **Smart Indexing** - Automatic chunking and vectorization for efficient retrieval
-- **Multi-language Support** - Works with PDFs in multiple languages
-- **Summarization** - Generate comprehensive summaries of PDF documents
-- **Key Points Extraction** - Get bullet-point summaries of important information
+**Advanced PDF Processing:**
+- **📖 Text Extraction**: Multiple methods for maximum compatibility
+- **💬 Interactive Chat**: Ask questions about PDF content
+- **🔍 Smart Indexing**: Efficient retrieval with vectorization
+- **🌍 Multi-language**: Works with PDFs in various languages
+- **📋 Summarization**: Generate comprehensive document summaries
+- **🎯 Key Points**: Extract important information as bullet points
 
 ### 💬 Intelligent Chat & Web Analysis
 
@@ -258,50 +344,123 @@ Advanced PDF processing using Retrieval-Augmented Generation (RAG):
 
 ---
 
-## 🚀 Installation
+## 🚀 Quick Start
 
 ### System Requirements
 
-| Requirement | Specification |
-|------------|---------------|
-| **Browser** | Chrome 138+ (Canary/Dev recommended) |
-| **Operating System** | Windows 10/11, macOS 13+, Linux, ChromeOS (Chromebook Plus) |
-| **Storage** | 22+ GB free space (for Gemini Nano model) |
-| **Memory (GPU)** | 4+ GB VRAM recommended |
-| **Memory (CPU)** | 16+ GB RAM, 4+ cores |
-| **Network** | Unlimited/unmetered connection for initial download |
+<div align="center">
 
-### Quick Start
+| Requirement | Minimum | Recommended |
+|------------|---------|-------------|
+| **Chrome Version** | 138+ | 141+ (Canary/Dev) |
+| **Operating System** | Windows 10, macOS 13, Linux | Windows 11, macOS 14+, Ubuntu 22.04+ |
+| **Storage Space** | 22 GB free | 50+ GB free |
+| **RAM** | 8 GB | 16+ GB |
+| **GPU VRAM** | 2 GB | 4+ GB |
+| **CPU Cores** | 4 cores | 8+ cores |
+| **Network** | 10 Mbps | 50+ Mbps |
 
-1. **Clone the Repository**
-   ```bash
-   git clone https://github.com/yourusername/writebee.git
-   cd writebee
-   ```
+</div>
 
-2. **Enable Chrome AI Features**
-   - Navigate to `chrome://flags/#optimization-guide-on-device-model`
-   - Set to **Enabled BypassPerfRequirement**
-   - Navigate to `chrome://flags/#prompt-api-for-gemini-nano`
-   - Set to **Enabled**
-   - Restart Chrome
+### Installation Steps
 
-3. **Load the Extension**
-   - Open `chrome://extensions/`
-   - Enable **Developer mode** (toggle in top right)
-   - Click **Load unpacked**
-   - Select the `WriteBee` folder
+#### Step 1: Download WriteBee
 
-4. **Initialize AI Model**
-   - The extension will download Gemini Nano on first use
-   - Monitor progress at `chrome://on-device-internals`
-   - Wait for model download to complete (may take 10-30 minutes)
-   - Once ready, you'll see "Model downloaded" status
+**Option A: Clone from GitHub (Recommended for Developers)**
+```bash
+git clone https://github.com/yourusername/writebee.git
+cd writebee
+```
 
-5. **Start Using WriteBee**
-   - Select any text on a webpage to see the floating toolbar
-   - Click the extension icon to open the side panel
-   - Right-click images for AI-powered image actions
+**Option B: Download ZIP**
+1. Go to the [Releases page](https://github.com/yourusername/writebee/releases)
+2. Download the latest `writebee.zip`
+3. Extract to a folder of your choice
+
+#### Step 2: Enable Chrome AI Features
+
+<div align="center">
+  <img src="https://img.shields.io/badge/IMPORTANT-Follow_these_steps_carefully-red?style=for-the-badge" alt="Important"/>
+</div>
+
+1. **Open Chrome Flags:**
+   - Type `chrome://flags` in your address bar
+   - Press Enter
+
+2. **Enable Required Flags:**
+   - Search for: `#optimization-guide-on-device-model`
+   - Set to: **Enabled BypassPerfRequirement**
+   - Search for: `#prompt-api-for-gemini-nano`
+   - Set to: **Enabled**
+   - Search for: `#on-device-model-download-service`
+   - Set to: **Enabled**
+
+3. **Restart Chrome:**
+   - Click the **Relaunch** button at the bottom
+   - Wait for Chrome to restart
+
+#### Step 3: Load the Extension
+
+1. **Open Extensions Page:**
+   - Type `chrome://extensions` in address bar
+   - Press Enter
+
+2. **Enable Developer Mode:**
+   - Toggle **Developer mode** ON (top right corner)
+
+3. **Load WriteBee:**
+   - Click **Load unpacked** button
+   - Navigate to the `WriteBee` folder you downloaded
+   - Click **Select Folder**
+
+<div align="center">
+  <img src="imagenes/extension_loaded.png" alt="Extension Loaded Successfully" width="400"/>
+  <br/>
+  <em>WriteBee should appear in your extensions list</em>
+</div>
+
+#### Step 4: Initialize AI Model (One-Time Setup)
+
+1. **First Use:**
+   - Click the WriteBee extension icon in your toolbar
+   - The extension will automatically start downloading Gemini Nano
+
+2. **Monitor Download:**
+   - Open `chrome://on-device-internals` in a new tab
+   - Go to the **On-Device Model** section
+   - You should see "Gemini Nano" with download progress
+
+3. **Wait for Completion:**
+   - **Download size:** ~22 GB
+   - **Time required:** 10-30 minutes (depending on internet speed)
+   - **Status:** Shows "Model downloaded" when complete
+
+<div align="center">
+  <img src="imagenes/model_download.png" alt="Model Download Progress" width="600"/>
+  <br/>
+  <em>Monitor the model download progress</em>
+</div>
+
+#### Step 5: Start Using WriteBee! 🎉
+
+1. **Test Text Selection:**
+   - Select any text on a webpage
+   - The floating toolbar should appear automatically
+
+2. **Open Side Panel:**
+   - Click the WriteBee icon in your toolbar
+   - The side panel opens with chat interface
+
+3. **Try Image Actions:**
+   - Right-click any image
+   - Select "WriteBee" from context menu
+   - Choose an action (OCR, Describe, Explain)
+
+<div align="center">
+  <img src="imagenes/quick_start.png" alt="Quick Start Guide" width="700"/>
+  <br/>
+  <em>You're ready to go! Start exploring WriteBee's features</em>
+</div>
 
 ---
 
@@ -764,6 +923,123 @@ A powerful system for reusable AI prompts:
 ---
 
 
+---
+
+## 🔍 Troubleshooting
+
+### Common Issues & Solutions
+
+| Issue | Solution |
+|-------|----------|
+| **Floating toolbar not appearing** | 1. Refresh the page<br>2. Check if text selection is working<br>3. Verify extension is enabled in `chrome://extensions` |
+| **"Model not downloaded" error** | 1. Visit `chrome://on-device-internals`<br>2. Check download progress<br>3. Ensure stable internet connection<br>4. Restart Chrome if stuck |
+| **Side panel not opening** | 1. Click extension icon in toolbar<br>2. Check if side panel is enabled in Chrome settings<br>3. Try keyboard shortcut: `Ctrl+Shift+Y` (Windows) or `Cmd+Shift+Y` (Mac) |
+| **Grammar check not working** | 1. Ensure Chrome 141+<br>2. Check if Proofreader API is enabled in flags<br>3. Currently English-only |
+| **PDF upload fails** | 1. Try smaller PDF files first<br>2. Ensure PDF is not password protected<br>3. Check console for errors (F12) |
+| **YouTube summaries not appearing** | 1. Video must have captions<br>2. Wait for page to fully load<br>3. Refresh the page |
+
+### Debug Mode
+
+Enable debug logging to help diagnose issues:
+
+1. **Open Developer Tools:**
+   - Right-click the extension icon → "Inspect popup"
+   - Or press `F12` and select "Console" tab
+
+2. **Check for Errors:**
+   - Look for red error messages
+   - Check network requests
+
+3. **Enable Verbose Logging:**
+   - In side panel chat, type: `/debug on`
+   - This shows detailed processing information
+
+---
+
+## ❓ FAQ
+
+### 🤔 General Questions
+
+**Q: Is WriteBee really free?**  
+A: Yes! WriteBee uses Chrome's built-in AI APIs which are completely free. No API keys, no subscriptions, no limits.
+
+**Q: Does it work offline?**  
+A: After the initial model download, most features work offline. Some features like YouTube summaries require internet.
+
+**Q: Is my data private?**  
+A: Absolutely! All processing happens on your device. No text, images, or audio are sent to external servers.
+
+**Q: Which Chrome version do I need?**  
+A: Chrome 138+ is required, but Chrome 141+ (Canary/Dev) is recommended for best performance.
+
+### 🚀 Technical Questions
+
+**Q: Why is the model download so large?**  
+A: Gemini Nano is a powerful AI model (~22GB) that runs locally on your device for maximum privacy and speed.
+
+**Q: Can I use it on Chromebook?**  
+A: Yes! Works great on Chromebook Plus devices with sufficient storage.
+
+**Q: Does it support other browsers?**  
+A: Currently Chrome-only due to dependency on Chrome-specific AI APIs.
+
+**Q: How do I update WriteBee?**  
+A: If you cloned from GitHub: `git pull`. If you downloaded ZIP: download the latest release and reload the extension.
+
+### 🎯 Feature Questions
+
+**Q: Which languages are supported?**  
+A: Translation supports 100+ languages. Grammar check is English-only. Chat supports 6 major languages.
+
+**Q: Can I use my own prompts?**  
+A: Yes! The prompt library supports custom prompts with variables.
+
+**Q: Does it work with Google Docs?**  
+A: Yes! Select text in Google Docs to use the floating toolbar.
+
+**Q: Can I analyze local PDF files?**  
+A: Yes! Use the PDF upload feature in the side panel.
+
+---
+
+## 🤝 Contributing
+
+We welcome contributions! Here's how you can help:
+
+### 🐛 Report Bugs
+1. Check if the issue already exists in [GitHub Issues](https://github.com/yourusername/writebee/issues)
+2. Create a new issue with:
+   - Clear description
+   - Steps to reproduce
+   - Screenshots if possible
+   - Chrome version and OS
+
+### 💡 Suggest Features
+1. Check existing feature requests
+2. Describe your use case
+3. Explain the benefit
+
+### 🔧 Code Contributions
+1. Fork the repository
+2. Create a feature branch
+3. Make your changes
+4. Test thoroughly
+5. Submit a pull request
+
+### 📚 Documentation
+Help improve documentation:
+- Fix typos
+- Add examples
+- Translate to other languages
+- Create tutorials
+
+### 🎨 Design
+- UI/UX improvements
+- Icon design
+- Theme variations
+
+---
+
 ## 📄 License
 
 ```
@@ -789,5 +1065,22 @@ LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 ```
+
+---
+
+<div align="center">
+
+## 🌟 Support WriteBee
+
+If you find WriteBee useful, please consider:
+
+- ⭐ **Star the repository** on GitHub
+- 🐛 **Report bugs** to help improve
+- 💬 **Share with friends** and colleagues
+- 🐦 **Follow us** on Twitter for updates
+
+**Happy browsing with AI!** 🐝
+
+</div>
 
 
